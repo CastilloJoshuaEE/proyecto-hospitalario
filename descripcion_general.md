@@ -19,3 +19,7 @@ Las funcionalidades clave son:
 3. **Mejorar la integridad de los datos** mediante validaciones (ej. formato de cédula, unicidad de cédulas, rangos de fecha) y evitando duplicidades.
 4. **Asegurar la persistencia de la información** para que los datos no se pierdan al cerrar la aplicación, implementando un sistema de guardado y carga automática.
 5. **Proveer una interfaz gráfica intuitiva** basada en ventanas internas (`JInternalFrame`) dentro de un escritorio principal (`JDesktopPane`), similar a múltiples aplicaciones abiertas simultáneamente.
+
+VIDEO DEMOSTRATIVO
+
+https://drive.google.com/file/d/1BByHSAnPwCAOPpEk5yBINgvToNvgR2ig/view?usp=sharing
